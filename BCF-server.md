@@ -12,10 +12,10 @@ Use these shortcodes:
 The API URI is listed under wp-admin -> settings -> BCF Management
 
 # API:  
-### Supported method: JSON  
+Supported method: JSON  
   
 ### Supported functions:  
-Bimsie1AuthInterface:  
+Bimsie1AuthInterface (http://bimsie.openbimstandards.org):  
 *      getAccessMethod()  
 *      isLoggedIn()  
 *      login(username, password)  
