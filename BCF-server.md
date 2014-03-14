@@ -1,15 +1,16 @@
 The server is a wordpress plugin. Put the bim-bcf-management folder in your wp-plugins directory and activate the plugin.
 
 Under wp-admin you can configure the 'extensions.xsd' options. Viewing op topics and uploading zip files are supported.  
+The API URI is listed under wp-admin -> settings -> BCF Management  
   
-Use these shortcodes:  
+### Use these Wordpress shortcodes:  
 [showMyIssues] - to show issues assigned to and added by the logged in user.  
 [showAddIssueForm] - to add a topic (not recommended to do this by hand).  
 [showIssues] - to show all issues from projects.  
 [showIssue] - to show a single issue (configure this page under settings).
 [showAddZipForm] - to show the form to upload bcfzip files.  
   
-The API URI is listed under wp-admin -> settings -> BCF Management
+
 
 # API:  
 Supported method: JSON  
