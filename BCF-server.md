@@ -4,11 +4,11 @@ Under wp-admin you can configure the 'extensions.xsd' options. Viewing op topics
 The API URI is listed under wp-admin -> settings -> BCF Management  
   
 ### Use these Wordpress shortcodes:  
-[showMyIssues] - to show issues assigned to and added by the logged in user.  
-[showAddIssueForm] - to add a topic (not recommended to do this by hand).  
-[showIssues] - to show all issues from projects.  
-[showIssue] - to show a single issue (configure this page under settings).
-[showAddZipForm] - to show the form to upload bcfzip files.  
+* [showMyIssues] - to show issues assigned to and added by the logged in user.  
+* [showAddIssueForm] - to add a topic (not recommended to do this by hand).  
+* [showIssues] - to show all issues from projects.  
+* [showIssue] - to show a single issue (configure this page under settings).
+* [showAddZipForm] - to show the form to upload bcfzip files.  
   
 
 
@@ -27,6 +27,6 @@ Bimsie1BcfInterface:
 *      addIssue(issue)  
 *      getExtensions()  
 
-### How to use
+### How to use:
 Supply a JSON encoded string as request parameter, POST or GET are both supported, like:  
 http://bcftest.smartbim.org/wp-content/plugins/bim-bcf-management/api.php?{"request":{"interface":"Bimsie1AuthInterface","method":"getAccessMethod","parameters":{}}}
