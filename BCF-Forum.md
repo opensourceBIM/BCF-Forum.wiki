@@ -1,9 +1,9 @@
-The server is a wordpress plugin. Put the bim-bcf-management folder in your wp-plugins directory and activate the plugin.
+The BCF Forum is a wordpress plugin. Upload the zip into your wordpress plugin management page under /wp-admin. Or manually unzip the folder and put the contents in your wp-plugins directory and activate the plugin.
 
 Under wp-admin you can configure the 'extensions.xsd' options. Viewing op topics and uploading zip files are supported.  
 The API URI is listed under wp-admin -> settings -> BCF Management  
   
-### Use these Wordpress shortcodes:  
+### Use these Wordpress shortcodes on pages:  
 * [showMyIssues] - to show issues assigned to and added by the logged in user.  
 * [showAddIssueForm] - to add a topic (not recommended to do this by hand).  
 * [showIssues] - to show all issues from projects.  
